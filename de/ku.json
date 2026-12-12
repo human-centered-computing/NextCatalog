@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "country": "de",
+  "locale": "ku",
+  "institutions": [
+    {
+      "domain": "hs-rm.de",
+      "name": "Hochschule RheinMain",
+      "description": "Profîla mînak a veavakirinê ji bo Hochschule RheinMain."
+    }
+  ]
+}

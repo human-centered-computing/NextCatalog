@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "country": "de",
+  "locale": "tr",
+  "institutions": [
+    {
+      "domain": "hs-rm.de",
+      "name": "Hochschule RheinMain",
+      "description": "Hochschule RheinMain için örnek yapılandırma profili."
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "country": "tr",
+  "locale": "ku",
+  "institutions": [
+    {
+      "domain": "hacettepe.edu.tr",
+      "name": "Zanîngeha Hacettepeyê",
+      "description": "Profîla mîhengên nimûne ji bo Zanîngeha Hacettepeyê."
+    },
+    {
+      "domain": "harran.edu.tr",
+      "name": "Zanîngeha Harranê",
+      "description": "Profîla mîhengan ji bo Zanîngeha Harranê."
+    },
+    {
+      "domain": "sanliurfa.bel.tr",
+      "name": "Şaredariya Bajarê Mezin a Riha",
+      "description": "Profîla mîhengên nimûne ji bo Şaredariya Bajarê Mezin a Riha."
+    },
+    {
+      "domain": "siverek.bel.tr",
+      "name": "Şaredariya Sêwregê",
+      "description": "Profîla mîhengên nimûne ji bo Şaredariya Sêwregê."
+    }
+  ]
+}

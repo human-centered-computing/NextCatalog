@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "country": "de",
+  "locale": "zh-CN",
+  "institutions": [
+    {
+      "domain": "hs-rm.de",
+      "name": "莱茵美因应用科学大学",
+      "description": "莱茵美因应用科学大学的参考配置文件。"
+    }
+  ]
+}

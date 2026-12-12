@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "defaultCountry": "tr",
+  "countries": [
+    {
+      "id": "tr",
+      "nativeName": "Türkiye",
+      "names": {
+        "en": "Türkiye",
+        "tr": "Türkiye",
+        "de": "Türkei",
+        "ar": "تركيا",
+        "ku": "Tirkiye",
+        "es": "Turquía",
+        "zh-CN": "土耳其",
+        "ja": "トルコ"
+      }
+    },
+    {
+      "id": "de",
+      "nativeName": "Deutschland",
+      "names": {
+        "en": "Germany",
+        "tr": "Almanya",
+        "de": "Deutschland",
+        "ar": "ألمانيا",
+        "ku": "Almanya",
+        "es": "Alemania",
+        "zh-CN": "德国",
+        "ja": "ドイツ"
+      }
+    }
+  ]
+}

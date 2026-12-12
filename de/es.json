@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "country": "de",
+  "locale": "es",
+  "institutions": [
+    {
+      "domain": "hs-rm.de",
+      "name": "Hochschule RheinMain",
+      "description": "Perfil de configuración de referencia para Hochschule RheinMain."
+    }
+  ]
+}

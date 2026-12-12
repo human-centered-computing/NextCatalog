@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "country": "tr",
+  "locale": "ar",
+  "institutions": [
+    {
+      "domain": "hacettepe.edu.tr",
+      "name": "جامعة حاجت تبه",
+      "description": "ملف إعداد مرجعي لـ جامعة حاجت تبه."
+    },
+    {
+      "domain": "harran.edu.tr",
+      "name": "جامعة حران",
+      "description": "ملف إعداد لجامعة حران."
+    },
+    {
+      "domain": "sanliurfa.bel.tr",
+      "name": "بلدية شانلي أورفا الكبرى",
+      "description": "ملف إعداد مرجعي لبلدية شانلي أورفا الكبرى."
+    },
+    {
+      "domain": "siverek.bel.tr",
+      "name": "بلدية سيفريك",
+      "description": "ملف إعداد مرجعي لـ بلدية سيفريك."
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "country": "tr",
+  "locale": "es",
+  "institutions": [
+    {
+      "domain": "hacettepe.edu.tr",
+      "name": "Universidad Hacettepe",
+      "description": "Perfil de configuración de referencia para Universidad Hacettepe."
+    },
+    {
+      "domain": "harran.edu.tr",
+      "name": "Universidad de Harran",
+      "description": "Perfil de configuración para la Universidad de Harran."
+    },
+    {
+      "domain": "sanliurfa.bel.tr",
+      "name": "Municipalidad Metropolitana de Şanlıurfa",
+      "description": "Perfil de configuración de referencia para la Municipalidad Metropolitana de Şanlıurfa."
+    },
+    {
+      "domain": "siverek.bel.tr",
+      "name": "Municipio de Siverek",
+      "description": "Perfil de configuración de referencia para Municipio de Siverek."
+    }
+  ]
+}

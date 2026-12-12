@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "country": "tr",
+  "locale": "de",
+  "institutions": [
+    {
+      "domain": "hacettepe.edu.tr",
+      "name": "Hacettepe-Universität",
+      "description": "Beispielkonfiguration für Hacettepe-Universität."
+    },
+    {
+      "domain": "harran.edu.tr",
+      "name": "Universität Harran",
+      "description": "Konfigurationsprofil für die Universität Harran."
+    },
+    {
+      "domain": "sanliurfa.bel.tr",
+      "name": "Großstadtgemeinde Şanlıurfa",
+      "description": "Referenzprofil für die Großstadtgemeinde Şanlıurfa."
+    },
+    {
+      "domain": "siverek.bel.tr",
+      "name": "Stadtverwaltung Siverek",
+      "description": "Beispielkonfiguration für Stadtverwaltung Siverek."
+    }
+  ]
+}

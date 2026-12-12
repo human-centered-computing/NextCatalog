@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "country": "tr",
+  "locale": "tr",
+  "institutions": [
+    {
+      "domain": "hacettepe.edu.tr",
+      "name": "Hacettepe Üniversitesi",
+      "description": "Hacettepe Üniversitesi için örnek yapılandırma profili."
+    },
+    {
+      "domain": "harran.edu.tr",
+      "name": "Harran Üniversitesi",
+      "description": "Harran Üniversitesi için hazırlanan yapılandırma profili."
+    },
+    {
+      "domain": "sanliurfa.bel.tr",
+      "name": "Şanlıurfa Büyükşehir Belediyesi",
+      "description": "Şanlıurfa Büyükşehir Belediyesi için örnek yapılandırma profili."
+    },
+    {
+      "domain": "siverek.bel.tr",
+      "name": "Siverek Belediyesi",
+      "description": "Siverek Belediyesi için örnek yapılandırma profili."
+    }
+  ]
+}

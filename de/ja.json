@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "country": "de",
+  "locale": "ja",
+  "institutions": [
+    {
+      "domain": "hs-rm.de",
+      "name": "ラインマイン応用科学大学",
+      "description": "ラインマイン応用科学大学の参照設定プロファイル。"
+    }
+  ]
+}

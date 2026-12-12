@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "country": "tr",
+  "locale": "ja",
+  "institutions": [
+    {
+      "domain": "hacettepe.edu.tr",
+      "name": "ハジェテペ大学",
+      "description": "ハジェテペ大学向けの参考設定プロファイル。"
+    },
+    {
+      "domain": "harran.edu.tr",
+      "name": "ハッラン大学",
+      "description": "ハッラン大学向けの設定プロファイル。"
+    },
+    {
+      "domain": "sanliurfa.bel.tr",
+      "name": "シャンルウルファ大都市自治体",
+      "description": "シャンルウルファ大都市自治体向けの参照設定プロファイル。"
+    },
+    {
+      "domain": "siverek.bel.tr",
+      "name": "シヴェレク市役所",
+      "description": "シヴェレク市役所向けの参考設定プロファイル。"
+    }
+  ]
+}
