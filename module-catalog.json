@@ -18,7 +18,8 @@
       "id": "nextai",
       "name": "NextAI",
       "repository": "nextai",
-      "category": "ai-and-governance"
+      "category": "ai-and-governance",
+      "installationRole": "shell"
     },
     {
       "id": "nextapi",
@@ -253,7 +254,8 @@
       "id": "nextlog",
       "name": "NextLog",
       "repository": "nextlog",
-      "category": "evidence-impact-and-publication"
+      "category": "evidence-impact-and-publication",
+      "installationRole": "shell"
     },
     {
       "id": "nextmessage",
