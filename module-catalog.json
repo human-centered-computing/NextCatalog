@@ -390,7 +390,8 @@
       "id": "nextvoice",
       "name": "NextVoice",
       "repository": "nextvoice",
-      "category": "human-entry-and-participation"
+      "category": "human-entry-and-participation",
+      "installationRole": "shell"
     },
     {
       "id": "nextvoicecenter",
