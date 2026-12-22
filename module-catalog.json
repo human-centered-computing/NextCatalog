@@ -360,7 +360,7 @@
       "name": "NextSupport",
       "repository": "nextsupport",
       "category": "human-entry-and-participation",
-      "installationRole": "recommended"
+      "installationRole": "shell"
     },
     {
       "id": "nexttask",
