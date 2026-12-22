@@ -4,31 +4,38 @@
   "modules": [
     {
       "id": "nextagora",
-      "name": "NextAgora"
+      "name": "NextAgora",
+      "repository": "nextagora"
     },
     {
       "id": "nextagro",
-      "name": "NextAgro"
+      "name": "NextAgro",
+      "repository": "nextagro"
     },
     {
       "id": "nextai",
-      "name": "NextAI"
+      "name": "NextAI",
+      "repository": "nextai"
     },
     {
       "id": "nextapi",
-      "name": "NextAPI"
+      "name": "NextAPI",
+      "repository": "nextapi"
     },
     {
       "id": "nextapproval",
-      "name": "NextApproval"
+      "name": "NextApproval",
+      "repository": "nextapproval"
     },
     {
       "id": "nextarchitecture",
-      "name": "NextArchitecture"
+      "name": "NextArchitecture",
+      "repository": "nextarchitecture"
     },
     {
       "id": "nextarchive",
-      "name": "NextArchive"
+      "name": "NextArchive",
+      "repository": "nextarchive"
     },
     {
       "id": "nextarticle",
@@ -36,11 +43,13 @@
     },
     {
       "id": "nextaudit",
-      "name": "NextAudit"
+      "name": "NextAudit",
+      "repository": "nextaudit"
     },
     {
       "id": "nextcatalog",
-      "name": "NextCatalog"
+      "name": "NextCatalog",
+      "repository": "NextCatalog"
     },
     {
       "id": "nextcity",
@@ -48,11 +57,13 @@
     },
     {
       "id": "nextcode",
-      "name": "NextCode"
+      "name": "NextCode",
+      "repository": "nextcode"
     },
     {
       "id": "nextcollect",
-      "name": "NextCollect"
+      "name": "NextCollect",
+      "repository": "nextcollect"
     },
     {
       "id": "nextconfig",
@@ -60,55 +71,72 @@
     },
     {
       "id": "nextcontribution",
-      "name": "NextContribution"
+      "name": "NextContribution",
+      "repository": "nextcontribution"
     },
     {
       "id": "nextcouncil",
-      "name": "NextCouncil"
+      "name": "NextCouncil",
+      "repository": "nextcouncil"
     },
     {
       "id": "nextdata",
-      "name": "NextData"
+      "name": "NextData",
+      "repository": "nextdata"
     },
     {
       "id": "nextdesign",
-      "name": "NextDesign"
+      "name": "NextDesign",
+      "repository": "nextdesign"
     },
     {
       "id": "nextdeveloper",
-      "name": "NextDeveloper"
+      "name": "NextDeveloper",
+      "repository": "nextdeveloper"
     },
     {
       "id": "nextdevops",
-      "name": "NextDevOps"
+      "name": "NextDevOps",
+      "repository": "nextdevops"
     },
     {
       "id": "nextdocs",
-      "name": "NextDocs"
+      "name": "NextDocs",
+      "repository": "nextdocs"
     },
     {
       "id": "nextenergy",
-      "name": "NextEnergy"
+      "name": "NextEnergy",
+      "repository": "nextenergy"
     },
     {
       "id": "nextethics",
-      "name": "NextEthics"
+      "name": "NextEthics",
+      "repository": "nextethics"
     },
     {
       "id": "nextevidence",
       "name": "NextEvidence"
     },
     {
+      "id": "nextevidence-public",
+      "name": "nextevidence-public",
+      "repository": "nextevidence-public"
+    },
+    {
       "id": "nextflow",
-      "name": "NextFlow"
+      "name": "NextFlow",
+      "repository": "nextflow"
     },
     {
       "id": "nextform",
-      "name": "NextForm"
+      "name": "NextForm",
+      "repository": "nextform"
     },
     {
       "id": "nextgeo",
-      "name": "NextGeo"
+      "name": "NextGeo",
+      "repository": "nextgeo"
     },
     {
       "id": "nexthealthy",
@@ -120,31 +148,38 @@
     },
     {
       "id": "nexthuman",
-      "name": "NextHuman"
+      "name": "NextHuman",
+      "repository": "nexthuman"
     },
     {
       "id": "nexthumanai",
-      "name": "NextHumanAI"
+      "name": "NextHumanAI",
+      "repository": "nexthumanai"
     },
     {
       "id": "nexthumancenteredtransformationarchitect",
-      "name": "NextHumanCenteredTransformationArchitect"
+      "name": "NextHumanCenteredTransformationArchitect",
+      "repository": "nexthumancenteredtransformationarchitect"
     },
     {
       "id": "nextid",
-      "name": "NextID"
+      "name": "NextID",
+      "repository": "nextid"
     },
     {
       "id": "nextintegration",
-      "name": "NextIntegration"
+      "name": "NextIntegration",
+      "repository": "nextintegration"
     },
     {
       "id": "nextiot",
-      "name": "NextIoT"
+      "name": "NextIoT",
+      "repository": "nextiot"
     },
     {
       "id": "nextknowledge",
-      "name": "NextKnowledge"
+      "name": "NextKnowledge",
+      "repository": "nextknowledge"
     },
     {
       "id": "nextlawyer",
@@ -152,15 +187,18 @@
     },
     {
       "id": "nextledger",
-      "name": "NextLedger"
+      "name": "NextLedger",
+      "repository": "nextledger"
     },
     {
       "id": "nextlife",
-      "name": "NextLife"
+      "name": "NextLife",
+      "repository": "nextlife"
     },
     {
       "id": "nextlife-framework",
-      "name": "NextLife-Framework"
+      "name": "NextLife-Framework",
+      "repository": "nextlife-framework"
     },
     {
       "id": "nextlifecoin",
@@ -168,43 +206,53 @@
     },
     {
       "id": "nextlog",
-      "name": "NextLog"
+      "name": "NextLog",
+      "repository": "nextlog"
     },
     {
       "id": "nextmessage",
-      "name": "NextMessage"
+      "name": "NextMessage",
+      "repository": "nextmessage"
     },
     {
       "id": "nextmonitor",
-      "name": "NextMonitor"
+      "name": "NextMonitor",
+      "repository": "nextmonitor"
     },
     {
       "id": "nextnotify",
-      "name": "NextNotify"
+      "name": "NextNotify",
+      "repository": "nextnotify"
     },
     {
       "id": "nextopensource",
-      "name": "NextOpenSource"
+      "name": "NextOpenSource",
+      "repository": "nextopensource"
     },
     {
       "id": "nextorg",
-      "name": "NextOrg"
+      "name": "NextOrg",
+      "repository": "nextorg"
     },
     {
       "id": "nextperson",
-      "name": "NextPerson"
+      "name": "NextPerson",
+      "repository": "nextperson"
     },
     {
       "id": "nextproject",
-      "name": "NextProject"
+      "name": "NextProject",
+      "repository": "nextproject"
     },
     {
       "id": "nextreport",
-      "name": "NextReport"
+      "name": "NextReport",
+      "repository": "nextreport"
     },
     {
       "id": "nextresult",
-      "name": "NextResult"
+      "name": "NextResult",
+      "repository": "nextresult"
     },
     {
       "id": "nextroadmap",
@@ -212,51 +260,63 @@
     },
     {
       "id": "nextrole",
-      "name": "NextRole"
+      "name": "NextRole",
+      "repository": "nextrole"
     },
     {
       "id": "nextsearch",
-      "name": "NextSearch"
+      "name": "NextSearch",
+      "repository": "nextsearch"
     },
     {
       "id": "nextsecurity",
-      "name": "NextSecurity"
+      "name": "NextSecurity",
+      "repository": "nextsecurity"
     },
     {
       "id": "nextsetup",
-      "name": "NextSetup"
+      "name": "NextSetup",
+      "repository": "NextSetup"
     },
     {
       "id": "nextshield",
-      "name": "NextShield"
+      "name": "NextShield",
+      "repository": "nextshield"
     },
     {
       "id": "nextstorage",
-      "name": "NextStorage"
+      "name": "NextStorage",
+      "repository": "nextstorage"
     },
     {
       "id": "nextsupport",
-      "name": "NextSupport"
+      "name": "NextSupport",
+      "repository": "nextsupport"
     },
     {
       "id": "nexttask",
-      "name": "NextTask"
+      "name": "NextTask",
+      "repository": "nexttask"
     },
     {
       "id": "nextteach",
-      "name": "NextTeach"
+      "name": "NextTeach",
+      "repository": "nextteach"
     },
     {
       "id": "nextview",
-      "name": "NextView"
+      "name": "NextView",
+      "repository": "nextview"
     },
     {
       "id": "nextvision",
-      "name": "NextVision"
+      "name": "NextVision",
+      "repository": "nextvision"
     },
     {
       "id": "nextvoice",
-      "name": "NextVoice"
+      "name": "NextVoice",
+      "repository": "nextvoice"
     },
     {
       "id": "nextvoicecenter",
@@ -268,11 +328,13 @@
     },
     {
       "id": "nextvote",
-      "name": "NextVote"
+      "name": "NextVote",
+      "repository": "nextvote"
     },
     {
       "id": "nextwater",
-      "name": "NextWater"
+      "name": "NextWater",
+      "repository": "nextwater"
     }
   ]
 }
