@@ -105,7 +105,8 @@
       "id": "nextdesign",
       "name": "NextDesign",
       "repository": "nextdesign",
-      "category": "workspace"
+      "category": "workspace",
+      "installationRole": "core"
     },
     {
       "id": "nextdeveloper",
@@ -198,7 +199,8 @@
       "id": "nextid",
       "name": "NextID",
       "repository": "nextid",
-      "category": "identity-and-control"
+      "category": "identity-and-control",
+      "installationRole": "core"
     },
     {
       "id": "nextintegration",
@@ -233,7 +235,8 @@
       "id": "nextlife",
       "name": "NextLife",
       "repository": "nextlife",
-      "category": "workspace"
+      "category": "workspace",
+      "installationRole": "core"
     },
     {
       "id": "nextlife-framework",
@@ -351,7 +354,8 @@
       "id": "nextsupport",
       "name": "NextSupport",
       "repository": "nextsupport",
-      "category": "human-entry-and-participation"
+      "category": "human-entry-and-participation",
+      "installationRole": "recommended"
     },
     {
       "id": "nexttask",
