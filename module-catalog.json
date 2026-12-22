@@ -113,7 +113,8 @@
       "id": "nextdeveloper",
       "name": "NextDeveloper",
       "repository": "nextdeveloper",
-      "category": "transformation-and-delivery"
+      "category": "transformation-and-delivery",
+      "installationRole": "shell"
     },
     {
       "id": "nextdevops",
