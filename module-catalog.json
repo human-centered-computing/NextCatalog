@@ -273,7 +273,8 @@
       "id": "nextnotify",
       "name": "NextNotify",
       "repository": "nextnotify",
-      "category": "human-entry-and-participation"
+      "category": "human-entry-and-participation",
+      "installationRole": "shell"
     },
     {
       "id": "nextopensource",
@@ -320,7 +321,8 @@
       "id": "nextrole",
       "name": "NextRole",
       "repository": "nextrole",
-      "category": "identity-and-control"
+      "category": "identity-and-control",
+      "installationRole": "shell"
     },
     {
       "id": "nextsearch",
@@ -344,7 +346,8 @@
       "id": "nextshield",
       "name": "NextShield",
       "repository": "nextshield",
-      "category": "ai-and-governance"
+      "category": "ai-and-governance",
+      "installationRole": "shell"
     },
     {
       "id": "nextstorage",
@@ -453,5 +456,6 @@
       "tr": "Alan uygulamaları",
       "en": "Domain applications"
     }
-  ]
+  ],
+  "installationRolesVersion": 1
 }
