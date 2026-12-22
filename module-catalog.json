@@ -31,7 +31,8 @@
       "id": "nextapproval",
       "name": "NextApproval",
       "repository": "nextapproval",
-      "category": "ai-and-governance"
+      "category": "ai-and-governance",
+      "installationRole": "shell"
     },
     {
       "id": "nextarchitecture",
@@ -88,7 +89,8 @@
       "id": "nextcontribution",
       "name": "NextContribution",
       "repository": "nextcontribution",
-      "category": "evidence-impact-and-publication"
+      "category": "evidence-impact-and-publication",
+      "installationRole": "shell"
     },
     {
       "id": "nextcouncil",
@@ -287,7 +289,8 @@
       "id": "nextorg",
       "name": "NextOrg",
       "repository": "nextorg",
-      "category": "identity-and-control"
+      "category": "identity-and-control",
+      "installationRole": "shell"
     },
     {
       "id": "nextperson",
@@ -299,7 +302,8 @@
       "id": "nextproject",
       "name": "NextProject",
       "repository": "nextproject",
-      "category": "transformation-and-delivery"
+      "category": "transformation-and-delivery",
+      "installationRole": "shell"
     },
     {
       "id": "nextreport",
@@ -311,7 +315,8 @@
       "id": "nextresult",
       "name": "NextResult",
       "repository": "nextresult",
-      "category": "evidence-impact-and-publication"
+      "category": "evidence-impact-and-publication",
+      "installationRole": "shell"
     },
     {
       "id": "nextroadmap",
@@ -354,7 +359,8 @@
       "id": "nextstorage",
       "name": "NextStorage",
       "repository": "nextstorage",
-      "category": "data-and-knowledge"
+      "category": "data-and-knowledge",
+      "installationRole": "shell"
     },
     {
       "id": "nextsupport",
