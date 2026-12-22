@@ -407,7 +407,8 @@
       "id": "nextvote",
       "name": "NextVote",
       "repository": "nextvote",
-      "category": "human-entry-and-participation"
+      "category": "human-entry-and-participation",
+      "installationRole": "shell"
     },
     {
       "id": "nextwater",
