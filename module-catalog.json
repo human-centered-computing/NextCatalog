@@ -6,422 +6,503 @@
       "id": "nextagora",
       "name": "NextAgora",
       "repository": "nextagora",
-      "category": "transformation-and-delivery"
+      "category": "transformation-and-delivery",
+      "label": "Ideas Forum"
     },
     {
       "id": "nextagro",
       "name": "NextAgro",
       "repository": "nextagro",
-      "category": "domain-applications"
+      "category": "domain-applications",
+      "label": "Agriculture"
     },
     {
       "id": "nextai",
       "name": "NextAI",
       "repository": "nextai",
       "category": "ai-and-governance",
-      "installationRole": "shell"
+      "installationRole": "shell",
+      "label": "Artificial Intelligence"
     },
     {
       "id": "nextapi",
       "name": "NextAPI",
       "repository": "nextapi",
-      "category": "data-and-knowledge"
+      "category": "data-and-knowledge",
+      "label": "API Management"
     },
     {
       "id": "nextapproval",
       "name": "NextApproval",
       "repository": "nextapproval",
       "category": "ai-and-governance",
-      "installationRole": "shell"
+      "installationRole": "shell",
+      "label": "Approval"
     },
     {
       "id": "nextarchitecture",
       "name": "NextArchitecture",
       "repository": "nextarchitecture",
-      "category": "ai-and-governance"
+      "category": "ai-and-governance",
+      "label": "Architecture Design"
     },
     {
       "id": "nextarchive",
       "name": "NextArchive",
       "repository": "nextarchive",
-      "category": "data-and-knowledge"
+      "category": "data-and-knowledge",
+      "label": "Archive"
     },
     {
       "id": "nextarticle",
       "name": "NextArticle",
-      "category": "evidence-impact-and-publication"
+      "category": "evidence-impact-and-publication",
+      "label": "Academic Publishing"
     },
     {
       "id": "nextaudit",
       "name": "NextAudit",
       "repository": "nextaudit",
-      "category": "evidence-impact-and-publication"
+      "category": "evidence-impact-and-publication",
+      "label": "Audit"
     },
     {
       "id": "nextcatalog",
       "name": "NextCatalog",
       "repository": "NextCatalog",
-      "category": "identity-and-control"
+      "category": "identity-and-control",
+      "label": "Module Catalog"
     },
     {
       "id": "nextcity",
       "name": "NextCity",
-      "category": "domain-applications"
+      "category": "domain-applications",
+      "label": "Smart City"
     },
     {
       "id": "nextcode",
       "name": "NextCode",
       "repository": "nextcode",
-      "category": "transformation-and-delivery"
+      "category": "transformation-and-delivery",
+      "label": "Code Management"
     },
     {
       "id": "nextcollect",
       "name": "NextCollect",
       "repository": "nextcollect",
-      "category": "data-and-knowledge"
+      "category": "data-and-knowledge",
+      "label": "Data Collection"
     },
     {
       "id": "nextconfig",
       "name": "NextConfig",
-      "category": "identity-and-control"
+      "category": "identity-and-control",
+      "label": "Configuration"
     },
     {
       "id": "nextcontribution",
       "name": "NextContribution",
       "repository": "nextcontribution",
       "category": "evidence-impact-and-publication",
-      "installationRole": "shell"
+      "installationRole": "shell",
+      "label": "Work and Contribution"
     },
     {
       "id": "nextcouncil",
       "name": "NextCouncil",
       "repository": "nextcouncil",
-      "category": "ai-and-governance"
+      "category": "ai-and-governance",
+      "label": "Councils"
     },
     {
       "id": "nextdata",
       "name": "NextData",
       "repository": "nextdata",
-      "category": "data-and-knowledge"
+      "category": "data-and-knowledge",
+      "label": "Data Management"
     },
     {
       "id": "nextdesign",
       "name": "NextDesign",
       "repository": "nextdesign",
       "category": "workspace",
-      "installationRole": "core"
+      "installationRole": "core",
+      "label": "Design"
     },
     {
       "id": "nextdeveloper",
       "name": "NextDeveloper",
       "repository": "nextdeveloper",
       "category": "transformation-and-delivery",
-      "installationRole": "shell"
+      "installationRole": "shell",
+      "label": "Project Development"
     },
     {
       "id": "nextdevops",
       "name": "NextDevOps",
       "repository": "nextdevops",
-      "category": "transformation-and-delivery"
+      "category": "transformation-and-delivery",
+      "label": "Deployment and Operations"
     },
     {
       "id": "nextdocs",
       "name": "NextDocs",
       "repository": "nextdocs",
-      "category": "data-and-knowledge"
+      "category": "data-and-knowledge",
+      "label": "Document Management"
     },
     {
       "id": "nextenergy",
       "name": "NextEnergy",
       "repository": "nextenergy",
-      "category": "domain-applications"
+      "category": "domain-applications",
+      "label": "Energy Management"
     },
     {
       "id": "nextethics",
       "name": "NextEthics",
       "repository": "nextethics",
-      "category": "ai-and-governance"
+      "category": "ai-and-governance",
+      "label": "Ethical Rules"
     },
     {
       "id": "nextevidence",
       "name": "NextEvidence",
-      "category": "evidence-impact-and-publication"
+      "category": "evidence-impact-and-publication",
+      "label": "Evidence Management"
     },
     {
       "id": "nextevidence-public",
       "name": "nextevidence-public",
       "repository": "nextevidence-public",
-      "category": "evidence-impact-and-publication"
+      "category": "evidence-impact-and-publication",
+      "label": "Public Evidence"
     },
     {
       "id": "nextflow",
       "name": "NextFlow",
       "repository": "nextflow",
-      "category": "transformation-and-delivery"
+      "category": "transformation-and-delivery",
+      "label": "Workflows"
     },
     {
       "id": "nextform",
       "name": "NextForm",
       "repository": "nextform",
-      "category": "human-entry-and-participation"
+      "category": "human-entry-and-participation",
+      "label": "Digital Forms"
     },
     {
       "id": "nextgeo",
       "name": "NextGeo",
       "repository": "nextgeo",
-      "category": "domain-applications"
+      "category": "domain-applications",
+      "label": "Maps and Location"
+    },
+    {
+      "id": "nextgithub",
+      "name": "NextGitHub",
+      "category": "identity-and-control",
+      "label": "GitHub Integration"
     },
     {
       "id": "nexthealthy",
       "name": "NextHealthy",
-      "category": "domain-applications"
+      "category": "domain-applications",
+      "label": "Health"
     },
     {
       "id": "nexthome",
       "name": "NextHome",
-      "category": "domain-applications"
+      "category": "domain-applications",
+      "label": "Home"
     },
     {
       "id": "nexthuman",
       "name": "NextHuman",
       "repository": "nexthuman",
-      "category": "ai-and-governance"
+      "category": "ai-and-governance",
+      "label": "Human-Centered Governance"
     },
     {
       "id": "nexthumanai",
       "name": "NextHumanAI",
       "repository": "nexthumanai",
-      "category": "ai-and-governance"
+      "category": "ai-and-governance",
+      "label": "Human-Centered AI"
     },
     {
       "id": "nexthumancenteredtransformationarchitect",
       "name": "NextHumanCenteredTransformationArchitect",
       "repository": "nexthumancenteredtransformationarchitect",
-      "category": "transformation-and-delivery"
+      "category": "transformation-and-delivery",
+      "label": "Transformation Architecture"
     },
     {
       "id": "nextid",
       "name": "NextID",
       "repository": "nextid",
       "category": "identity-and-control",
-      "installationRole": "core"
+      "installationRole": "core",
+      "label": "Identity and Access"
     },
     {
       "id": "nextintegration",
       "name": "NextIntegration",
       "repository": "nextintegration",
-      "category": "data-and-knowledge"
+      "category": "data-and-knowledge",
+      "label": "System Integration"
     },
     {
       "id": "nextiot",
       "name": "NextIoT",
       "repository": "nextiot",
-      "category": "domain-applications"
+      "category": "domain-applications",
+      "label": "Internet of Things"
     },
     {
       "id": "nextknowledge",
       "name": "NextKnowledge",
       "repository": "nextknowledge",
-      "category": "data-and-knowledge"
+      "category": "data-and-knowledge",
+      "label": "Knowledge Management"
+    },
+    {
+      "id": "nextlanguage",
+      "name": "NextLanguage",
+      "category": "data-and-knowledge",
+      "label": "Language and Translation"
     },
     {
       "id": "nextlawyer",
       "name": "NextLawyer",
-      "category": "ai-and-governance"
+      "category": "ai-and-governance",
+      "label": "Legal Support"
     },
     {
       "id": "nextledger",
       "name": "NextLedger",
       "repository": "nextledger",
-      "category": "evidence-impact-and-publication"
+      "category": "evidence-impact-and-publication",
+      "label": "Verifiable Ledger"
     },
     {
       "id": "nextlife",
       "name": "NextLife",
       "repository": "nextlife",
       "category": "workspace",
-      "installationRole": "core"
+      "installationRole": "core",
+      "label": "Workspace"
     },
     {
       "id": "nextlife-framework",
       "name": "NextLife-Framework",
       "repository": "nextlife-framework",
-      "category": "workspace"
+      "category": "workspace",
+      "label": "Shared Framework"
     },
     {
       "id": "nextlifecoin",
       "name": "NextLifeCoin",
-      "category": "evidence-impact-and-publication"
+      "category": "evidence-impact-and-publication",
+      "label": "Digital Contribution Token"
     },
     {
       "id": "nextlog",
       "name": "NextLog",
       "repository": "nextlog",
       "category": "evidence-impact-and-publication",
-      "installationRole": "shell"
+      "installationRole": "shell",
+      "label": "Activity Logs"
     },
     {
       "id": "nextmessage",
       "name": "NextMessage",
       "repository": "nextmessage",
-      "category": "human-entry-and-participation"
+      "category": "human-entry-and-participation",
+      "label": "Messaging"
     },
     {
       "id": "nextmonitor",
       "name": "NextMonitor",
       "repository": "nextmonitor",
-      "category": "evidence-impact-and-publication"
+      "category": "evidence-impact-and-publication",
+      "label": "System Monitoring"
     },
     {
       "id": "nextnotify",
       "name": "NextNotify",
       "repository": "nextnotify",
       "category": "human-entry-and-participation",
-      "installationRole": "shell"
+      "installationRole": "shell",
+      "label": "Notifications"
     },
     {
       "id": "nextopensource",
       "name": "NextOpenSource",
       "repository": "nextopensource",
-      "category": "transformation-and-delivery"
+      "category": "transformation-and-delivery",
+      "label": "Open Source"
     },
     {
       "id": "nextorg",
       "name": "NextOrg",
       "repository": "nextorg",
       "category": "identity-and-control",
-      "installationRole": "shell"
+      "installationRole": "shell",
+      "label": "Organization Management"
     },
     {
       "id": "nextperson",
       "name": "NextPerson",
       "repository": "nextperson",
-      "category": "identity-and-control"
+      "category": "identity-and-control",
+      "label": "Personal Profile"
     },
     {
       "id": "nextproject",
       "name": "NextProject",
       "repository": "nextproject",
       "category": "transformation-and-delivery",
-      "installationRole": "shell"
+      "installationRole": "shell",
+      "label": "Project Management"
     },
     {
       "id": "nextreport",
       "name": "NextReport",
       "repository": "nextreport",
-      "category": "evidence-impact-and-publication"
+      "category": "evidence-impact-and-publication",
+      "label": "Reporting"
     },
     {
       "id": "nextresult",
       "name": "NextResult",
       "repository": "nextresult",
       "category": "evidence-impact-and-publication",
-      "installationRole": "shell"
+      "installationRole": "shell",
+      "label": "Human Impact"
     },
     {
       "id": "nextroadmap",
       "name": "NextRoadmap",
-      "category": "transformation-and-delivery"
+      "category": "transformation-and-delivery",
+      "label": "Roadmap"
     },
     {
       "id": "nextrole",
       "name": "NextRole",
       "repository": "nextrole",
       "category": "identity-and-control",
-      "installationRole": "shell"
+      "installationRole": "shell",
+      "label": "Roles and Permissions"
     },
     {
       "id": "nextsearch",
       "name": "NextSearch",
       "repository": "nextsearch",
-      "category": "data-and-knowledge"
+      "category": "data-and-knowledge",
+      "label": "Search"
     },
     {
       "id": "nextsecurity",
       "name": "NextSecurity",
       "repository": "nextsecurity",
-      "category": "ai-and-governance"
+      "category": "ai-and-governance",
+      "label": "System Security"
     },
     {
       "id": "nextsetup",
       "name": "NextSetup",
       "repository": "NextSetup",
-      "category": "identity-and-control"
+      "category": "identity-and-control",
+      "label": "Setup"
     },
     {
       "id": "nextshield",
       "name": "NextShield",
       "repository": "nextshield",
       "category": "ai-and-governance",
-      "installationRole": "shell"
+      "installationRole": "shell",
+      "label": "Data Protection"
     },
     {
       "id": "nextstorage",
       "name": "NextStorage",
       "repository": "nextstorage",
       "category": "data-and-knowledge",
-      "installationRole": "shell"
+      "installationRole": "shell",
+      "label": "File Storage"
     },
     {
       "id": "nextsupport",
       "name": "NextSupport",
       "repository": "nextsupport",
       "category": "human-entry-and-participation",
-      "installationRole": "shell"
+      "installationRole": "shell",
+      "label": "Technical Support"
     },
     {
       "id": "nexttask",
       "name": "NextTask",
       "repository": "nexttask",
-      "category": "transformation-and-delivery"
+      "category": "transformation-and-delivery",
+      "label": "Task Management"
     },
     {
       "id": "nextteach",
       "name": "NextTeach",
       "repository": "nextteach",
-      "category": "domain-applications"
+      "category": "domain-applications",
+      "label": "Personalized Learning"
     },
     {
       "id": "nextview",
       "name": "NextView",
       "repository": "nextview",
-      "category": "workspace"
+      "category": "workspace",
+      "label": "Data Visualization"
     },
     {
       "id": "nextvision",
       "name": "NextVision",
       "repository": "nextvision",
-      "category": "domain-applications"
+      "category": "domain-applications",
+      "label": "Image Processing"
     },
     {
       "id": "nextvoice",
       "name": "NextVoice",
       "repository": "nextvoice",
       "category": "human-entry-and-participation",
-      "installationRole": "shell"
+      "installationRole": "shell",
+      "label": "Feedback"
     },
     {
       "id": "nextvoicecenter",
       "name": "NextVoiceCenter",
-      "category": "human-entry-and-participation"
+      "category": "human-entry-and-participation",
+      "label": "Feedback Center"
     },
     {
       "id": "nextvoiceresponse",
       "name": "NextVoiceResponse",
-      "category": "human-entry-and-participation"
+      "category": "human-entry-and-participation",
+      "label": "Feedback Responses"
     },
     {
       "id": "nextvote",
       "name": "NextVote",
       "repository": "nextvote",
       "category": "human-entry-and-participation",
-      "installationRole": "shell"
+      "installationRole": "shell",
+      "label": "Voting and Surveys"
     },
     {
       "id": "nextwater",
       "name": "NextWater",
       "repository": "nextwater",
-      "category": "domain-applications"
+      "category": "domain-applications",
+      "label": "Water Management"
     }
   ],
   "categories": [
@@ -466,5 +547,18 @@
       "en": "Domain applications"
     }
   ],
-  "installationRolesVersion": 2
+  "installationRolesVersion": 2,
+  "defaultLocale": "en",
+  "supportedLocales": [
+    "tr",
+    "en",
+    "de",
+    "ar",
+    "ku",
+    "es",
+    "zh-CN",
+    "ja",
+    "fr",
+    "ru"
+  ]
 }
