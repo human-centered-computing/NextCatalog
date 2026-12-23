@@ -15,3 +15,7 @@ Country directories have separate files for English, Turkish, German, Arabic, Ku
 3. **NextDesign:** add or update a presentation profile for approved artwork, colors, logos and other visible defaults. Do not put provisioning or authentication settings in a design profile.
 
 Most institutions do not need custom module code. Configure NextID and NextRole through the authorized deployment process when a deployment needs its own sign-in or access policies. NextSetup uses the public catalog to show institution choices and does not fetch private settings from it.
+
+## Localized module labels
+
+The [module catalog](module-catalog.json) is English by default. [Module localization standard](modules/README.md) documents the nine translation overlays, stable identity and selected-language rendering. These are public names, not deployment claims.

@@ -1,0 +1,7 @@
+# Module catalog standard · Modül katalog standardı
+
+The English main catalog is [module-catalog.json](../module-catalog.json). It contains only public module IDs, exact brand names, categories, published installation roles (where recorded) and short functional labels; it does not assert readiness, permissions, installation or implementation. Stable published IDs are retained; do not renumber or duplicate a module by language. Other locale files in [i18n](i18n) map each existing ID to its localized functional label. English is the default fallback, and clients must resolve both files at the same verified GitHub main revision. If remote data cannot be verified, show a versioned local copy with its source status; never fetch private institution config here. In NextDesign the shared title is `NextID: Identity and Access` (Turkish: `NextID: Kimlik ve Erişim`); duplicate page introductions are removed, while task-specific headings, actions and access safeguards remain.
+
+Türkçe: Ana katalog İngilizcedir. Dil dosyaları aynı modül kimliğine bağlı kısa işlev adlarını taşır. NextCatalog ve ortak üst başlık, seçilen dildeki karşılığı kullanır; yoksa varsayılan İngilizceye döner. Kurum, kullanıcı, yetki, kurulum ve özel geliştirme durumları bu herkese açık katalogda tutulmaz. Herhangi bir modüldeki üst başlık `ModülAdı: Kısa İşlev Adı` biçimindedir. Görünür tekrar kaldırılırken form ve işlem başlıkları korunur. Yeni modül eklenince ana kayıt ve desteklenen dil dosyaları birlikte güncellenir.
+
+Run `python3 scripts/check-module-catalog.py` before merge.
